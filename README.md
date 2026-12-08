@@ -273,7 +273,7 @@ For this prototype, a JSON file was used as the ticket store instead of a relati
 
 ## Author
 
-**Ashish Ramrav Jadhav**
+**Om Jagtap**
 
 AI Engineer | Generative AI Engineer
 
